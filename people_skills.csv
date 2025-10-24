@@ -1,0 +1,21 @@
+person_id,name,skills,interests
+u001,Alex Rautio,Android native:5;Infrastructure:3;Swift:4;Network engineering:2;Django:3,Linode / Upcloud;Application architecture;Clojure
+u002,Bea Korhonen,C#:3;Security:3;Performance & load testing:5;Application architecture:2;ClojureScript:2;Ansible:5,Accessibility development;AWS;PostgreSQL
+u003,Chris Niemi,Clojure:5;Performance & load testing:3;PostgreSQL:4;C#:4;AWS:5,HTMX;PL/pgSQL
+u004,Dana Salonen,TypeScript:2;Application architecture:5;KendoUI:4;E2E testing:5,AWS;Accessibility development
+u005,Eero Lehto,Security:4;Security & compliance testing:2;DNS:2;Application architecture:2,Data protection;ClojureScript
+u006,Fiona Saarinen,Network engineering:2;Java:5;Usability & accessibility testing:4;Information systems:2,Data protection;Android native;HTMX
+u007,Gus Vartiainen,"Java:5;Test planning, design and management:5;Linode / Upcloud:4;C#:3",Python;DNS;Kotlin
+u008,Helmi Jokinen,React Native:2;PostgreSQL:4;Gitlab CI:3;Kotlin:3;Clojure:5;Security:5,GraphQL;Python;Data protection
+u009,Ian Mikkola,Data engineering:3;HTMX:4;AWS:2;Clojure:5;Django:5,Network engineering;Unit & integration testing
+u010,Jade Virtanen,Django:4;Performance & load testing:4;Security:4;GraphQL:5,Gitlab CI;Kotlin
+u011,Kai Räsänen,DNS:4;C#:4;Application architecture:4;Webflow:4;TypeScript:3;SQL:4,Android native;Data engineering;Network engineering
+u012,Lara Tuominen,Infrastructure:3;E2E testing:2;Swift:5;Gitlab CI:4;Data engineering:5,"Analytics tools (GA4, firebase analytics, posthog);KendoUI;Java"
+u013,Mikko Aalto,Android native:4;ML / AI implementation:5;PostgreSQL:3;KendoUI:4,"Linode / Upcloud;Analytics tools (GA4, firebase analytics, posthog)"
+u014,Nina Laitinen,"Swift:3;Linode / Upcloud:3;PL/pgSQL:4;Monitoring tools (Prometheus, Grapfana):3",Data protection;AWS;Webflow
+u015,Otto Väisänen,Network engineering:2;KendoUI:4;iOS native:5;Podman / Docker:2;E2E testing:4,Linode / Upcloud;Unit & integration testing
+u016,Petra Haavisto,Performance & load testing:3;Java:5;Android native:3;Network engineering:2,TypeScript;Application architecture
+u017,Rene Laine,Data engineering:4;Unit & integration testing:4;Gitlab CI:3;Network engineering:3,GraphQL;React Native;C#
+u018,Sami Hiltunen,PL/pgSQL:4;DNS:4;Security & compliance testing:5;Information systems:2;Android native:4;PostgreSQL:2,Usability & accessibility testing;E2E testing;Java
+u019,Taru Eskola,Unix terminal:4;Unit & integration testing:2;Django:5;Data protection:4;PL/pgSQL:3,Clojure;React
+u020,Veera Korpela,"Test planning, design and management:3;E2E testing:4;PL/pgSQL:4;Clojure:4",Android native;DNS;Java

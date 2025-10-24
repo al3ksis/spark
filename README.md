@@ -1,6 +1,6 @@
 # Spark
 
-A Python script for intelligent people pairing based on skills and learning interests, with support for conversation starters and Slack integration.
+A Python script for intelligent people pairing based on skills and learning interests, with support for conversation starters.
 
 ## Overview
 
